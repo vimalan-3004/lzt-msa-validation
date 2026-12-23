@@ -1,0 +1,4 @@
+case,age_auth_min,a,p,c,n_events,h,S,S_star,resource_class,decision,input_status
+M_example_20min,20.0,0.513417119032592,0.6,0.9,0,1.0,0.6510377035646664,0.87,M,ALLOW,illustrative_assumption_not_observed
+H_attested_20min,20.0,0.513417119032592,0.8,0.9,0,1.0,0.7010377035646664,0.92,H,STEP_UP,illustrative_assumption_not_observed
+H_self_reported_20min,20.0,0.513417119032592,0.6,0.9,0,1.0,0.6510377035646664,,H,DENY_POSTURE,illustrative_assumption_not_observed
