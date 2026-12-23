@@ -1,1 +1,0 @@
-# lzt-msa-validation
